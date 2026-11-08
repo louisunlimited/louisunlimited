@@ -14,7 +14,7 @@ I'm open to any projects to work on it together!
 
 Svelte, Kotlin, Next.js, TypeScript, Swift, Golang, Express, Python, C++, Java, Mathematica, and more!
 
-## ⛳️ Some of my OpenSource Cotributions
+## ⛳️ Some of my OpenSource Contributions
 
 - **PrairieLearn**: PLFileEditor Settings & Theme Change. [Issue](https://github.com/PrairieLearn/PrairieLearn/issues/6460), [Pull Request](https://github.com/PrairieLearn/PrairieLearn/pull/6476)
 - **swiftlang**/swift-org-website: CEW and PSG addition. [Issue](https://github.com/apple/swift-org-website/issues/638), [Pull Request](https://github.com/apple/swift-org-website/pull/642)
