@@ -8,7 +8,7 @@ I'm open to any projects to work on it together!
 - 🗓 I'm looking to collaborate on OpenSource Projects/Hackathons/Competitions/...
 - 👨🏻‍💻 I'm currently learning [Swift](https://www.swift.org/about/), [Svelte](https://svelte.dev/), [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html)(sooo intersting!),  [Rust](https://www.rust-lang.org/), and [Golang](https://go.dev/) \[I'm also interested in security...🤫\]
 - ⚡️ Fun fact: I love to play the piano🎹 and I have a corgi🐾
-- 🌲 I made https://www.animenzpiano.com/ for [Animenz](https://www.youtube.com/@Animenzzz)!
+- 🌲 I made a website for [Animenz Piano Sheets](https://www.youtube.com/@Animenzzz) - No longer live
 
 ## 🚀 Current Languages and Tools
 
